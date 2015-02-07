@@ -38,5 +38,3 @@ DenyDate	貸出不可日テーブル
 |parking_id|パーキングID|integer|
 |date|貸出不可日|date|
 
-
-やることメモ
