@@ -32,8 +32,5 @@ DenyDate	貸出不可日テーブル
 id		
 parking_id	パーキングID	integer
 date		貸出不可日	
-		
-
-|test| ttt| 
 
 
