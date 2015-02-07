@@ -22,7 +22,7 @@ Reservation	予約テーブル
 |parking_id|パーキングID|integer|
 |start_at|予約開始時間|datetime|
 |end_at|予約終了時間|datetime|
-|status|状態|integer|1：希望（承認待ち）　2：可　3：不可|
+|status|状態|integer|1：承認待ち　2：承認　3：拒否|
 
 AllowTime	貸出可能時間テーブル（1パーキングにつき最多7レコード）
 
