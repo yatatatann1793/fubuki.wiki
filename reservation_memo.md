@@ -1,10 +1,9 @@
 # Reservation(予約) やること
 ## モデル
-### 定数宣言する 篠原
-* weekday
+### 定数宣言する 済
 * status
 
-### association 篠原
+### association 済
 belongs_to :user, parking
 
 ### 予約可能かどうか判定するメソッド作成
