@@ -20,10 +20,10 @@ belongs_to :user, parking
 ### show
 予約の詳細
 
-### new, crate 大谷
+### new, crate 大谷済
 予約を入れる
 
-### edit, update
+### edit, update　大谷済
 予約を変更する
 
 ### destroy
