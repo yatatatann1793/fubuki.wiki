@@ -1,10 +1,10 @@
 # Reservation(予約) やること
 ## モデル
-### 定数宣言する
+### 定数宣言する 篠原
 * weekday
 * status
 
-### association
+### association 篠原
 belongs_to :user, parking
 
 ### 予約可能かどうか判定するメソッド作成
@@ -21,7 +21,7 @@ belongs_to :user, parking
 ### show
 予約の詳細
 
-### new, crate
+### new, crate 大谷
 予約を入れる
 
 ### edit, update
